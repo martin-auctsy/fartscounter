@@ -1,0 +1,317 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "retry": "Réessayer",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "confirm": "Confirmer",
+    "done": "Terminé",
+    "next": "Suivant",
+    "back": "Retour",
+    "skip": "Passer",
+    "close": "Fermer",
+    "yes": "Oui",
+    "no": "Non",
+    "ok": "OK"
+  },
+  "tabs": {
+    "home": "Accueil",
+    "groups": "Groupes",
+    "stats": "Statistiques",
+    "profile": "Profil"
+  },
+  "home": {
+    "title": "Aujourd'hui",
+    "logButton": "+1",
+    "undoToast": "Enregistré ! Appuyez pour annuler",
+    "undo": "Annuler",
+    "todayCount": "Aujourd'hui",
+    "streak": "Série",
+    "activeStreak": "Série Active",
+    "cleanStreak": "Série Propre",
+    "days": "jours",
+    "soloMode": "Solo",
+    "groupMode": "Groupe",
+    "selectGroup": "Sélectionner Groupe",
+    "noLogsToday": "Aucun enregistrement aujourd'hui",
+    "confidence": {
+      "low": "Faible",
+      "medium": "Moyen",
+      "high": "Élevé"
+    },
+    "selfLog": "Soi-même",
+    "witnessLog": "Témoin"
+  },
+  "groups": {
+    "title": "Groupes",
+    "locked": {
+      "title": "Groupes Verrouillés",
+      "description": "Débloquez Premium pour créer des groupes et suivre ensemble avec vos amis, famille ou partenaire.",
+      "unlockButton": "Débloquer Premium"
+    },
+    "createGroup": "Créer un Groupe",
+    "joinGroup": "Rejoindre un Groupe",
+    "groupName": "Nom du Groupe",
+    "groupNamePlaceholder": "Entrez le nom du groupe",
+    "members": "Membres",
+    "member": "membre",
+    "recentActivity": "Activité Récente",
+    "disputes": "Contestations",
+    "noDisputes": "Aucune contestation",
+    "invite": {
+      "title": "Inviter des Membres",
+      "description": "Partagez ce code avec vos amis pour les inviter",
+      "code": "Code d'Invitation",
+      "copyCode": "Copier le Code",
+      "codeCopied": "Code copié !",
+      "shareLink": "Partager le Lien",
+      "enterCode": "Entrer le Code d'Invitation",
+      "enterCodePlaceholder": "Entrez le code",
+      "join": "Rejoindre",
+      "invalidCode": "Code d'invitation invalide"
+    },
+    "settings": {
+      "title": "Paramètres du Groupe",
+      "resetStats": "Réinitialiser les Stats",
+      "resetConfirm": "Êtes-vous sûr de vouloir réinitialiser toutes les statistiques du groupe ?",
+      "removeMember": "Retirer un Membre",
+      "removeConfirm": "Retirer ce membre du groupe ?",
+      "transferOwnership": "Transférer la Propriété",
+      "transferConfirm": "Transférer la propriété à ce membre ?",
+      "leaveGroup": "Quitter le Groupe",
+      "leaveConfirm": "Êtes-vous sûr de vouloir quitter ce groupe ?",
+      "deleteGroup": "Supprimer le Groupe",
+      "deleteConfirm": "Cela supprimera définitivement le groupe et toutes ses données."
+    },
+    "empty": {
+      "title": "Pas Encore de Groupes",
+      "description": "Créez un groupe ou rejoignez-en un avec un code d'invitation"
+    },
+    "ownerBadge": "Propriétaire"
+  },
+  "stats": {
+    "title": "Statistiques",
+    "today": "Aujourd'hui",
+    "thisWeek": "Cette Semaine",
+    "thisMonth": "Ce Mois",
+    "thisYear": "Cette Année",
+    "allTime": "Tout le Temps",
+    "last7Days": "7 Derniers Jours",
+    "currentStreak": "Série Actuelle",
+    "longestStreak": "Plus Longue Série",
+    "totalLogs": "Total des Enregistrements",
+    "averagePerDay": "Moyenne/Jour",
+    "premium": {
+      "title": "Analyses Avancées",
+      "description": "Débloquez Premium pour les cartes thermiques, tendances et analyses détaillées",
+      "unlock": "Débloquer Premium"
+    },
+    "heatmap": {
+      "title": "Carte Thermique d'Activité",
+      "hour": "Heure",
+      "weekday": "Jour"
+    },
+    "trends": {
+      "title": "Tendances",
+      "increasing": "En hausse",
+      "decreasing": "En baisse",
+      "stable": "Stable"
+    },
+    "breakdown": {
+      "title": "Répartition",
+      "selfVsWitness": "Soi-même vs Témoin",
+      "self": "Auto-enregistré",
+      "witness": "Témoin",
+      "disputeRatio": "Ratio de Contestations"
+    },
+    "peakTimes": {
+      "title": "Heures de Pointe",
+      "peakHour": "Heure de Pointe",
+      "peakDay": "Jour de Pointe"
+    },
+    "export": {
+      "title": "Exporter les Données",
+      "button": "Exporter CSV"
+    },
+    "weeklyRecap": {
+      "title": "Récap Hebdomadaire",
+      "generate": "Générer la Carte Récap",
+      "share": "Partager"
+    }
+  },
+  "profile": {
+    "title": "Profil",
+    "premium": {
+      "status": "Statut Premium",
+      "active": "Premium Actif",
+      "inactive": "Plan Gratuit",
+      "restore": "Restaurer les Achats",
+      "restoring": "Restauration...",
+      "restored": "Achats restaurés !",
+      "noRestoreable": "Aucun achat à restaurer"
+    },
+    "settings": {
+      "title": "Paramètres",
+      "language": "Langue",
+      "theme": "Thème",
+      "themeLight": "Clair",
+      "themeDark": "Sombre",
+      "themeSystem": "Système",
+      "notifications": "Notifications",
+      "notificationsEnabled": "Activées",
+      "notificationsDisabled": "Désactivées",
+      "dailyReminder": "Rappel Quotidien",
+      "reminderTime": "Heure du Rappel"
+    },
+    "account": {
+      "title": "Compte",
+      "email": "E-mail",
+      "signOut": "Se Déconnecter",
+      "signOutConfirm": "Êtes-vous sûr de vouloir vous déconnecter ?",
+      "deleteAccount": "Supprimer le Compte",
+      "deleteConfirm": "Cela supprimera définitivement votre compte et toutes vos données."
+    },
+    "legal": {
+      "title": "Mentions Légales",
+      "privacy": "Politique de Confidentialité",
+      "terms": "Conditions d'Utilisation"
+    },
+    "about": {
+      "title": "À Propos",
+      "version": "Version",
+      "rateApp": "Noter l'App",
+      "feedback": "Envoyer des Commentaires"
+    }
+  },
+  "auth": {
+    "title": "Bienvenue",
+    "subtitle": "Suivez en privé. Amusez-vous.",
+    "email": "E-mail",
+    "emailPlaceholder": "Entrez votre e-mail",
+    "sendMagicLink": "Envoyer le Lien Magique",
+    "sending": "Envoi...",
+    "checkEmail": "Vérifiez Votre E-mail",
+    "checkEmailDescription": "Nous avons envoyé un lien magique à {{email}}. Appuyez sur le lien pour vous connecter.",
+    "resend": "Renvoyer le Lien",
+    "changeEmail": "Utiliser un autre e-mail",
+    "error": {
+      "invalidEmail": "Veuillez entrer un e-mail valide",
+      "sendFailed": "Échec de l'envoi du lien magique. Veuillez réessayer.",
+      "expired": "Lien expiré. Veuillez en demander un nouveau."
+    }
+  },
+  "onboarding": {
+    "skip": "Passer",
+    "getStarted": "Commencer",
+    "screen1": {
+      "title": "Comment voulez-vous suivre ?",
+      "solo": {
+        "title": "Suivi Solo",
+        "description": "Suivez en privé, juste pour vous"
+      },
+      "together": {
+        "title": "Suivre Ensemble",
+        "description": "Créez un groupe avec amis, famille ou partenaire"
+      },
+      "note": "Une personne débloque Premium. Les invités rejoignent gratuitement."
+    },
+    "screen2": {
+      "title": "Quel est votre objectif ?",
+      "reduce": {
+        "title": "Réduire",
+        "description": "Suivre pour devenir plus conscient et réduire"
+      },
+      "tracking": {
+        "title": "Juste Suivre",
+        "description": "Garder un historique sans objectif spécifique"
+      },
+      "curiosity": {
+        "title": "Pure Curiosité",
+        "description": "Je veux juste connaître les chiffres"
+      }
+    },
+    "screen3": {
+      "title": "Rappel Quotidien",
+      "description": "Recevez un rappel doux pour enregistrer votre journée",
+      "enable": "Activer le Rappel",
+      "noThanks": "Non merci"
+    }
+  },
+  "paywall": {
+    "title": "Débloquer Premium",
+    "subtitle": "Créez des groupes et suivez ensemble",
+    "lifetime": "Accès à Vie",
+    "price": "{{price}}",
+    "oneTimePurchase": "Achat unique",
+    "features": {
+      "groups": "Créer des groupes illimités",
+      "invites": "Inviter des amis (ils rejoignent gratuitement)",
+      "analytics": "Analyses avancées & cartes thermiques",
+      "export": "Exporter vos données",
+      "recap": "Cartes récap hebdomadaires"
+    },
+    "unlock": "Débloquer Premium",
+    "maybeLater": "Peut-être Plus Tard",
+    "restore": "Restaurer les Achats",
+    "terms": "Conditions d'Utilisation",
+    "privacy": "Politique de Confidentialité"
+  },
+  "log": {
+    "pending": "En attente",
+    "confirmed": "Confirmé",
+    "contested": "Contesté",
+    "deny": "Refuser",
+    "denyConfirm": "Refuser cet enregistrement ?",
+    "denied": "Enregistrement refusé",
+    "timeRemaining": "{{minutes}}m restantes pour refuser"
+  },
+  "notifications": {
+    "dailyReminder": {
+      "title": "Check-in Quotidien",
+      "body": "N'oubliez pas d'enregistrer aujourd'hui !"
+    },
+    "witnessLog": {
+      "title": "Nouvel Enregistrement",
+      "body": "{{name}} en a enregistré un pour vous"
+    },
+    "dispute": {
+      "title": "Enregistrement Contesté",
+      "body": "{{name}} a refusé votre enregistrement"
+    }
+  },
+  "errors": {
+    "network": "Erreur réseau. Veuillez vérifier votre connexion.",
+    "unknown": "Quelque chose s'est mal passé. Veuillez réessayer.",
+    "unauthorized": "Session expirée. Veuillez vous reconnecter."
+  },
+  "languages": {
+    "en": "Anglais",
+    "es": "Espagnol",
+    "de": "Allemand",
+    "nl": "Néerlandais",
+    "fr": "Français",
+    "pl": "Polonais"
+  },
+  "weekdays": {
+    "short": {
+      "mon": "Lun",
+      "tue": "Mar",
+      "wed": "Mer",
+      "thu": "Jeu",
+      "fri": "Ven",
+      "sat": "Sam",
+      "sun": "Dim"
+    },
+    "long": {
+      "mon": "Lundi",
+      "tue": "Mardi",
+      "wed": "Mercredi",
+      "thu": "Jeudi",
+      "fri": "Vendredi",
+      "sat": "Samedi",
+      "sun": "Dimanche"
+    }
+  }
+}

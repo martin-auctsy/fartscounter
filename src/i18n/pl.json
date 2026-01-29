@@ -1,0 +1,317 @@
+{
+  "common": {
+    "loading": "Ładowanie...",
+    "error": "Wystąpił błąd",
+    "retry": "Spróbuj ponownie",
+    "cancel": "Anuluj",
+    "save": "Zapisz",
+    "delete": "Usuń",
+    "confirm": "Potwierdź",
+    "done": "Gotowe",
+    "next": "Dalej",
+    "back": "Wstecz",
+    "skip": "Pomiń",
+    "close": "Zamknij",
+    "yes": "Tak",
+    "no": "Nie",
+    "ok": "OK"
+  },
+  "tabs": {
+    "home": "Główna",
+    "groups": "Grupy",
+    "stats": "Statystyki",
+    "profile": "Profil"
+  },
+  "home": {
+    "title": "Dzisiaj",
+    "logButton": "+1",
+    "undoToast": "Zapisano! Dotknij, aby cofnąć",
+    "undo": "Cofnij",
+    "todayCount": "Dzisiaj",
+    "streak": "Seria",
+    "activeStreak": "Aktywna Seria",
+    "cleanStreak": "Czysta Seria",
+    "days": "dni",
+    "soloMode": "Solo",
+    "groupMode": "Grupa",
+    "selectGroup": "Wybierz Grupę",
+    "noLogsToday": "Brak wpisów dzisiaj",
+    "confidence": {
+      "low": "Niski",
+      "medium": "Średni",
+      "high": "Wysoki"
+    },
+    "selfLog": "Własny",
+    "witnessLog": "Świadek"
+  },
+  "groups": {
+    "title": "Grupy",
+    "locked": {
+      "title": "Grupy Zablokowane",
+      "description": "Odblokuj Premium, aby tworzyć grupy i śledzić razem z przyjaciółmi, rodziną lub partnerem.",
+      "unlockButton": "Odblokuj Premium"
+    },
+    "createGroup": "Utwórz Grupę",
+    "joinGroup": "Dołącz do Grupy",
+    "groupName": "Nazwa Grupy",
+    "groupNamePlaceholder": "Wprowadź nazwę grupy",
+    "members": "Członkowie",
+    "member": "członek",
+    "recentActivity": "Ostatnia Aktywność",
+    "disputes": "Spory",
+    "noDisputes": "Brak sporów",
+    "invite": {
+      "title": "Zaproś Członków",
+      "description": "Udostępnij ten kod znajomym, aby ich zaprosić",
+      "code": "Kod Zaproszenia",
+      "copyCode": "Kopiuj Kod",
+      "codeCopied": "Kod skopiowany!",
+      "shareLink": "Udostępnij Link",
+      "enterCode": "Wprowadź Kod Zaproszenia",
+      "enterCodePlaceholder": "Wprowadź kod",
+      "join": "Dołącz",
+      "invalidCode": "Nieprawidłowy kod zaproszenia"
+    },
+    "settings": {
+      "title": "Ustawienia Grupy",
+      "resetStats": "Resetuj Statystyki",
+      "resetConfirm": "Czy na pewno chcesz zresetować wszystkie statystyki grupy?",
+      "removeMember": "Usuń Członka",
+      "removeConfirm": "Usunąć tego członka z grupy?",
+      "transferOwnership": "Przenieś Własność",
+      "transferConfirm": "Przenieść własność na tego członka?",
+      "leaveGroup": "Opuść Grupę",
+      "leaveConfirm": "Czy na pewno chcesz opuścić tę grupę?",
+      "deleteGroup": "Usuń Grupę",
+      "deleteConfirm": "To trwale usunie grupę i wszystkie jej dane."
+    },
+    "empty": {
+      "title": "Brak Grup",
+      "description": "Utwórz grupę lub dołącz do jednej za pomocą kodu zaproszenia"
+    },
+    "ownerBadge": "Właściciel"
+  },
+  "stats": {
+    "title": "Statystyki",
+    "today": "Dzisiaj",
+    "thisWeek": "Ten Tydzień",
+    "thisMonth": "Ten Miesiąc",
+    "thisYear": "Ten Rok",
+    "allTime": "Cały Czas",
+    "last7Days": "Ostatnie 7 Dni",
+    "currentStreak": "Aktualna Seria",
+    "longestStreak": "Najdłuższa Seria",
+    "totalLogs": "Łączna Liczba Wpisów",
+    "averagePerDay": "Średnia/Dzień",
+    "premium": {
+      "title": "Zaawansowane Analizy",
+      "description": "Odblokuj Premium dla map cieplnych, trendów i szczegółowych analiz",
+      "unlock": "Odblokuj Premium"
+    },
+    "heatmap": {
+      "title": "Mapa Cieplna Aktywności",
+      "hour": "Godzina",
+      "weekday": "Dzień"
+    },
+    "trends": {
+      "title": "Trendy",
+      "increasing": "Rosnący",
+      "decreasing": "Malejący",
+      "stable": "Stabilny"
+    },
+    "breakdown": {
+      "title": "Podział",
+      "selfVsWitness": "Własny vs Świadek",
+      "self": "Samodzielnie zapisane",
+      "witness": "Świadek",
+      "disputeRatio": "Współczynnik Sporów"
+    },
+    "peakTimes": {
+      "title": "Godziny Szczytu",
+      "peakHour": "Godzina Szczytu",
+      "peakDay": "Dzień Szczytu"
+    },
+    "export": {
+      "title": "Eksportuj Dane",
+      "button": "Eksportuj CSV"
+    },
+    "weeklyRecap": {
+      "title": "Podsumowanie Tygodnia",
+      "generate": "Generuj Kartę Podsumowania",
+      "share": "Udostępnij"
+    }
+  },
+  "profile": {
+    "title": "Profil",
+    "premium": {
+      "status": "Status Premium",
+      "active": "Premium Aktywne",
+      "inactive": "Plan Darmowy",
+      "restore": "Przywróć Zakupy",
+      "restoring": "Przywracanie...",
+      "restored": "Zakupy przywrócone!",
+      "noRestoreable": "Brak zakupów do przywrócenia"
+    },
+    "settings": {
+      "title": "Ustawienia",
+      "language": "Język",
+      "theme": "Motyw",
+      "themeLight": "Jasny",
+      "themeDark": "Ciemny",
+      "themeSystem": "Systemowy",
+      "notifications": "Powiadomienia",
+      "notificationsEnabled": "Włączone",
+      "notificationsDisabled": "Wyłączone",
+      "dailyReminder": "Codzienne Przypomnienie",
+      "reminderTime": "Czas Przypomnienia"
+    },
+    "account": {
+      "title": "Konto",
+      "email": "E-mail",
+      "signOut": "Wyloguj się",
+      "signOutConfirm": "Czy na pewno chcesz się wylogować?",
+      "deleteAccount": "Usuń Konto",
+      "deleteConfirm": "To trwale usunie Twoje konto i wszystkie dane."
+    },
+    "legal": {
+      "title": "Prawne",
+      "privacy": "Polityka Prywatności",
+      "terms": "Warunki Użytkowania"
+    },
+    "about": {
+      "title": "O Aplikacji",
+      "version": "Wersja",
+      "rateApp": "Oceń Aplikację",
+      "feedback": "Wyślij Opinię"
+    }
+  },
+  "auth": {
+    "title": "Witaj",
+    "subtitle": "Śledź prywatnie. Baw się dobrze.",
+    "email": "E-mail",
+    "emailPlaceholder": "Wprowadź swój e-mail",
+    "sendMagicLink": "Wyślij Magiczny Link",
+    "sending": "Wysyłanie...",
+    "checkEmail": "Sprawdź Swoją Pocztę",
+    "checkEmailDescription": "Wysłaliśmy magiczny link na {{email}}. Dotknij linku, aby się zalogować.",
+    "resend": "Wyślij Ponownie Link",
+    "changeEmail": "Użyj innego e-maila",
+    "error": {
+      "invalidEmail": "Wprowadź prawidłowy adres e-mail",
+      "sendFailed": "Nie udało się wysłać magicznego linku. Spróbuj ponownie.",
+      "expired": "Link wygasł. Poproś o nowy."
+    }
+  },
+  "onboarding": {
+    "skip": "Pomiń",
+    "getStarted": "Rozpocznij",
+    "screen1": {
+      "title": "Jak chcesz śledzić?",
+      "solo": {
+        "title": "Śledzenie Solo",
+        "description": "Śledź prywatnie, tylko dla siebie"
+      },
+      "together": {
+        "title": "Śledź Razem",
+        "description": "Utwórz grupę z przyjaciółmi, rodziną lub partnerem"
+      },
+      "note": "Jedna osoba odblokowuje Premium. Zaproszeni dołączają za darmo."
+    },
+    "screen2": {
+      "title": "Jaki jest Twój cel?",
+      "reduce": {
+        "title": "Zmniejszyć",
+        "description": "Śledź, aby być bardziej świadomym i zmniejszyć"
+      },
+      "tracking": {
+        "title": "Tylko Śledzenie",
+        "description": "Prowadź rejestr bez konkretnego celu"
+      },
+      "curiosity": {
+        "title": "Czysta Ciekawość",
+        "description": "Po prostu chcę znać liczby"
+      }
+    },
+    "screen3": {
+      "title": "Codzienne Przypomnienie",
+      "description": "Otrzymuj delikatne przypomnienie o zapisaniu swojego dnia",
+      "enable": "Włącz Przypomnienie",
+      "noThanks": "Nie, dziękuję"
+    }
+  },
+  "paywall": {
+    "title": "Odblokuj Premium",
+    "subtitle": "Twórz grupy i śledź razem",
+    "lifetime": "Dożywotni Dostęp",
+    "price": "{{price}}",
+    "oneTimePurchase": "Jednorazowy zakup",
+    "features": {
+      "groups": "Twórz nieograniczone grupy",
+      "invites": "Zapraszaj znajomych (dołączają za darmo)",
+      "analytics": "Zaawansowane analizy i mapy cieplne",
+      "export": "Eksportuj swoje dane",
+      "recap": "Tygodniowe karty podsumowania"
+    },
+    "unlock": "Odblokuj Premium",
+    "maybeLater": "Może Później",
+    "restore": "Przywróć Zakupy",
+    "terms": "Warunki Użytkowania",
+    "privacy": "Polityka Prywatności"
+  },
+  "log": {
+    "pending": "Oczekujący",
+    "confirmed": "Potwierdzony",
+    "contested": "Zakwestionowany",
+    "deny": "Odmów",
+    "denyConfirm": "Odmówić tego wpisu?",
+    "denied": "Wpis odmówiony",
+    "timeRemaining": "{{minutes}}m pozostało na odmowę"
+  },
+  "notifications": {
+    "dailyReminder": {
+      "title": "Codzienny Check-in",
+      "body": "Nie zapomnij zapisać dzisiaj!"
+    },
+    "witnessLog": {
+      "title": "Nowy Wpis",
+      "body": "{{name}} zapisał jeden dla Ciebie"
+    },
+    "dispute": {
+      "title": "Wpis Zakwestionowany",
+      "body": "{{name}} odmówił Twojego wpisu"
+    }
+  },
+  "errors": {
+    "network": "Błąd sieci. Sprawdź swoje połączenie.",
+    "unknown": "Coś poszło nie tak. Spróbuj ponownie.",
+    "unauthorized": "Sesja wygasła. Zaloguj się ponownie."
+  },
+  "languages": {
+    "en": "Angielski",
+    "es": "Hiszpański",
+    "de": "Niemiecki",
+    "nl": "Holenderski",
+    "fr": "Francuski",
+    "pl": "Polski"
+  },
+  "weekdays": {
+    "short": {
+      "mon": "Pon",
+      "tue": "Wt",
+      "wed": "Śr",
+      "thu": "Czw",
+      "fri": "Pt",
+      "sat": "Sob",
+      "sun": "Niedz"
+    },
+    "long": {
+      "mon": "Poniedziałek",
+      "tue": "Wtorek",
+      "wed": "Środa",
+      "thu": "Czwartek",
+      "fri": "Piątek",
+      "sat": "Sobota",
+      "sun": "Niedziela"
+    }
+  }
+}

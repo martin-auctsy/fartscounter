@@ -1,0 +1,326 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "done": "Done",
+    "next": "Next",
+    "back": "Back",
+    "skip": "Skip",
+    "close": "Close",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK"
+  },
+  "tabs": {
+    "home": "Home",
+    "groups": "Groups",
+    "stats": "Stats",
+    "profile": "Profile"
+  },
+  "home": {
+    "title": "Today",
+    "logButton": "+1",
+    "undoToast": "Logged! Tap to undo",
+    "undo": "Undo",
+    "todayCount": "Today",
+    "streak": "Streak",
+    "activeStreak": "Active Streak",
+    "cleanStreak": "Clean Streak",
+    "days": "days",
+    "soloMode": "Solo",
+    "groupMode": "Group",
+    "selectGroup": "Select Group",
+    "noLogsToday": "No logs today",
+    "confidence": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "selfLog": "Self",
+    "witnessLog": "Witnessed"
+  },
+  "groups": {
+    "title": "Groups",
+    "locked": {
+      "title": "Groups Locked",
+      "description": "Unlock Premium to create groups and track together with friends, family, or your partner.",
+      "unlockButton": "Unlock Premium"
+    },
+    "createGroup": "Create Group",
+    "joinGroup": "Join Group",
+    "groupName": "Group Name",
+    "groupNamePlaceholder": "Enter group name",
+    "members": "Members",
+    "member": "member",
+    "recentActivity": "Recent Activity",
+    "disputes": "Disputes",
+    "noDisputes": "No disputes",
+    "invite": {
+      "title": "Invite Members",
+      "description": "Share this code with friends to invite them",
+      "code": "Invite Code",
+      "copyCode": "Copy Code",
+      "codeCopied": "Code copied!",
+      "shareLink": "Share Link",
+      "enterCode": "Enter Invite Code",
+      "enterCodePlaceholder": "Enter code",
+      "join": "Join",
+      "invalidCode": "Invalid invite code"
+    },
+    "settings": {
+      "title": "Group Settings",
+      "resetStats": "Reset Stats",
+      "resetConfirm": "Are you sure you want to reset all group stats?",
+      "removeMember": "Remove Member",
+      "removeConfirm": "Remove this member from the group?",
+      "transferOwnership": "Transfer Ownership",
+      "transferConfirm": "Transfer ownership to this member?",
+      "leaveGroup": "Leave Group",
+      "leaveConfirm": "Are you sure you want to leave this group?",
+      "deleteGroup": "Delete Group",
+      "deleteConfirm": "This will permanently delete the group and all its data."
+    },
+    "empty": {
+      "title": "No Groups Yet",
+      "description": "Create a group or join one with an invite code"
+    },
+    "ownerBadge": "Owner"
+  },
+  "stats": {
+    "title": "Statistics",
+    "today": "Today",
+    "thisWeek": "This Week",
+    "thisMonth": "This Month",
+    "thisYear": "This Year",
+    "allTime": "All Time",
+    "last7Days": "Last 7 Days",
+    "currentStreak": "Current Streak",
+    "longestStreak": "Longest Streak",
+    "totalLogs": "Total Logs",
+    "averagePerDay": "Average/Day",
+    "premium": {
+      "title": "Advanced Analytics",
+      "description": "Unlock Premium for heatmaps, trends, and detailed insights",
+      "unlock": "Unlock Premium"
+    },
+    "heatmap": {
+      "title": "Activity Heatmap",
+      "hour": "Hour",
+      "weekday": "Day"
+    },
+    "trends": {
+      "title": "Trends",
+      "increasing": "Increasing",
+      "decreasing": "Decreasing",
+      "stable": "Stable"
+    },
+    "breakdown": {
+      "title": "Breakdown",
+      "selfVsWitness": "Self vs Witnessed",
+      "self": "Self-logged",
+      "witness": "Witnessed",
+      "disputeRatio": "Dispute Ratio"
+    },
+    "peakTimes": {
+      "title": "Peak Times",
+      "peakHour": "Peak Hour",
+      "peakDay": "Peak Day"
+    },
+    "export": {
+      "title": "Export Data",
+      "button": "Export CSV"
+    },
+    "weeklyRecap": {
+      "title": "Weekly Recap",
+      "generate": "Generate Recap Card",
+      "share": "Share"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "premium": {
+      "status": "Premium Status",
+      "active": "Premium Active",
+      "inactive": "Free Plan",
+      "restore": "Restore Purchases",
+      "restoring": "Restoring...",
+      "restored": "Purchases restored!",
+      "noRestoreable": "No purchases to restore"
+    },
+    "settings": {
+      "title": "Settings",
+      "language": "Language",
+      "theme": "Theme",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "themeSystem": "System",
+      "notifications": "Notifications",
+      "notificationsEnabled": "Enabled",
+      "notificationsDisabled": "Disabled",
+      "dailyReminder": "Daily Reminder",
+      "reminderTime": "Reminder Time"
+    },
+    "account": {
+      "title": "Account",
+      "email": "Email",
+      "signOut": "Sign Out",
+      "signOutConfirm": "Are you sure you want to sign out?",
+      "deleteAccount": "Delete Account",
+      "deleteConfirm": "This will permanently delete your account and all data."
+    },
+    "legal": {
+      "title": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    },
+    "about": {
+      "title": "About",
+      "version": "Version",
+      "rateApp": "Rate App",
+      "feedback": "Send Feedback"
+    }
+  },
+  "auth": {
+    "title": "Welcome",
+    "subtitle": "Track privately. Have fun.",
+    "email": "Email",
+    "emailPlaceholder": "Enter your email",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signingIn": "Signing in...",
+    "signingUp": "Signing up...",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "sendMagicLink": "Send Magic Link",
+    "sending": "Sending...",
+    "checkEmail": "Check Your Email",
+    "checkEmailDescription": "We sent a magic link to {{email}}. Tap the link to sign in.",
+    "resend": "Resend Link",
+    "changeEmail": "Use different email",
+    "error": {
+      "invalidEmail": "Please enter a valid email",
+      "passwordTooShort": "Password must be at least 6 characters",
+      "sendFailed": "Failed to send magic link. Please try again.",
+      "expired": "Link expired. Please request a new one."
+    }
+  },
+  "onboarding": {
+    "skip": "Skip",
+    "getStarted": "Get Started",
+    "screen1": {
+      "title": "How do you want to track?",
+      "solo": {
+        "title": "Solo Tracking",
+        "description": "Track privately, just for yourself"
+      },
+      "together": {
+        "title": "Track Together",
+        "description": "Create a group with friends, family, or partner"
+      },
+      "note": "One person unlocks Premium. Invitees join free."
+    },
+    "screen2": {
+      "title": "What's your goal?",
+      "reduce": {
+        "title": "Reduce",
+        "description": "Track to become more aware and reduce"
+      },
+      "tracking": {
+        "title": "Just Tracking",
+        "description": "Keep a record without any specific goal"
+      },
+      "curiosity": {
+        "title": "Pure Curiosity",
+        "description": "Just want to know the numbers"
+      }
+    },
+    "screen3": {
+      "title": "Daily Reminder",
+      "description": "Get a gentle reminder to log your day",
+      "enable": "Enable Reminder",
+      "noThanks": "No thanks"
+    }
+  },
+  "paywall": {
+    "title": "Unlock Premium",
+    "subtitle": "Create groups and track together",
+    "lifetime": "Lifetime Access",
+    "price": "{{price}}",
+    "oneTimePurchase": "One-time purchase",
+    "features": {
+      "groups": "Create unlimited groups",
+      "invites": "Invite friends (they join free)",
+      "analytics": "Advanced analytics & heatmaps",
+      "export": "Export your data",
+      "recap": "Weekly recap cards"
+    },
+    "unlock": "Unlock Premium",
+    "maybeLater": "Maybe Later",
+    "restore": "Restore Purchases",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy"
+  },
+  "log": {
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "contested": "Contested",
+    "deny": "Deny",
+    "denyConfirm": "Deny this log?",
+    "denied": "Log denied",
+    "timeRemaining": "{{minutes}}m remaining to deny"
+  },
+  "notifications": {
+    "dailyReminder": {
+      "title": "Daily Check-in",
+      "body": "Don't forget to log today!"
+    },
+    "witnessLog": {
+      "title": "New Log",
+      "body": "{{name}} logged one for you"
+    },
+    "dispute": {
+      "title": "Log Disputed",
+      "body": "{{name}} denied your log"
+    }
+  },
+  "errors": {
+    "network": "Network error. Please check your connection.",
+    "unknown": "Something went wrong. Please try again.",
+    "unauthorized": "Session expired. Please sign in again."
+  },
+  "languages": {
+    "en": "English",
+    "es": "Spanish",
+    "de": "German",
+    "nl": "Dutch",
+    "fr": "French",
+    "pl": "Polish"
+  },
+  "weekdays": {
+    "short": {
+      "mon": "Mon",
+      "tue": "Tue",
+      "wed": "Wed",
+      "thu": "Thu",
+      "fri": "Fri",
+      "sat": "Sat",
+      "sun": "Sun"
+    },
+    "long": {
+      "mon": "Monday",
+      "tue": "Tuesday",
+      "wed": "Wednesday",
+      "thu": "Thursday",
+      "fri": "Friday",
+      "sat": "Saturday",
+      "sun": "Sunday"
+    }
+  }
+}

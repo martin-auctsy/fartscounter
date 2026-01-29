@@ -1,0 +1,317 @@
+{
+  "common": {
+    "loading": "Laden...",
+    "error": "Er is een fout opgetreden",
+    "retry": "Opnieuw proberen",
+    "cancel": "Annuleren",
+    "save": "Opslaan",
+    "delete": "Verwijderen",
+    "confirm": "Bevestigen",
+    "done": "Klaar",
+    "next": "Volgende",
+    "back": "Terug",
+    "skip": "Overslaan",
+    "close": "Sluiten",
+    "yes": "Ja",
+    "no": "Nee",
+    "ok": "OK"
+  },
+  "tabs": {
+    "home": "Home",
+    "groups": "Groepen",
+    "stats": "Statistieken",
+    "profile": "Profiel"
+  },
+  "home": {
+    "title": "Vandaag",
+    "logButton": "+1",
+    "undoToast": "Geregistreerd! Tik om ongedaan te maken",
+    "undo": "Ongedaan maken",
+    "todayCount": "Vandaag",
+    "streak": "Reeks",
+    "activeStreak": "Actieve Reeks",
+    "cleanStreak": "Schone Reeks",
+    "days": "dagen",
+    "soloMode": "Solo",
+    "groupMode": "Groep",
+    "selectGroup": "Selecteer Groep",
+    "noLogsToday": "Geen registraties vandaag",
+    "confidence": {
+      "low": "Laag",
+      "medium": "Gemiddeld",
+      "high": "Hoog"
+    },
+    "selfLog": "Zelf",
+    "witnessLog": "Getuige"
+  },
+  "groups": {
+    "title": "Groepen",
+    "locked": {
+      "title": "Groepen Vergrendeld",
+      "description": "Ontgrendel Premium om groepen te maken en samen te volgen met vrienden, familie of je partner.",
+      "unlockButton": "Premium Ontgrendelen"
+    },
+    "createGroup": "Groep Maken",
+    "joinGroup": "Groep Deelnemen",
+    "groupName": "Groepsnaam",
+    "groupNamePlaceholder": "Voer groepsnaam in",
+    "members": "Leden",
+    "member": "lid",
+    "recentActivity": "Recente Activiteit",
+    "disputes": "Geschillen",
+    "noDisputes": "Geen geschillen",
+    "invite": {
+      "title": "Leden Uitnodigen",
+      "description": "Deel deze code met vrienden om ze uit te nodigen",
+      "code": "Uitnodigingscode",
+      "copyCode": "Code Kopiëren",
+      "codeCopied": "Code gekopieerd!",
+      "shareLink": "Link Delen",
+      "enterCode": "Uitnodigingscode Invoeren",
+      "enterCodePlaceholder": "Voer code in",
+      "join": "Deelnemen",
+      "invalidCode": "Ongeldige uitnodigingscode"
+    },
+    "settings": {
+      "title": "Groepsinstellingen",
+      "resetStats": "Statistieken Resetten",
+      "resetConfirm": "Weet je zeker dat je alle groepsstatistieken wilt resetten?",
+      "removeMember": "Lid Verwijderen",
+      "removeConfirm": "Dit lid uit de groep verwijderen?",
+      "transferOwnership": "Eigendom Overdragen",
+      "transferConfirm": "Eigendom overdragen aan dit lid?",
+      "leaveGroup": "Groep Verlaten",
+      "leaveConfirm": "Weet je zeker dat je deze groep wilt verlaten?",
+      "deleteGroup": "Groep Verwijderen",
+      "deleteConfirm": "Dit zal de groep en alle gegevens permanent verwijderen."
+    },
+    "empty": {
+      "title": "Nog Geen Groepen",
+      "description": "Maak een groep of neem deel met een uitnodigingscode"
+    },
+    "ownerBadge": "Eigenaar"
+  },
+  "stats": {
+    "title": "Statistieken",
+    "today": "Vandaag",
+    "thisWeek": "Deze Week",
+    "thisMonth": "Deze Maand",
+    "thisYear": "Dit Jaar",
+    "allTime": "Altijd",
+    "last7Days": "Laatste 7 Dagen",
+    "currentStreak": "Huidige Reeks",
+    "longestStreak": "Langste Reeks",
+    "totalLogs": "Totaal Registraties",
+    "averagePerDay": "Gemiddelde/Dag",
+    "premium": {
+      "title": "Geavanceerde Analyses",
+      "description": "Ontgrendel Premium voor heatmaps, trends en gedetailleerde inzichten",
+      "unlock": "Premium Ontgrendelen"
+    },
+    "heatmap": {
+      "title": "Activiteit Heatmap",
+      "hour": "Uur",
+      "weekday": "Dag"
+    },
+    "trends": {
+      "title": "Trends",
+      "increasing": "Stijgend",
+      "decreasing": "Dalend",
+      "stable": "Stabiel"
+    },
+    "breakdown": {
+      "title": "Uitsplitsing",
+      "selfVsWitness": "Zelf vs Getuige",
+      "self": "Zelf geregistreerd",
+      "witness": "Getuige",
+      "disputeRatio": "Geschillenratio"
+    },
+    "peakTimes": {
+      "title": "Piektijden",
+      "peakHour": "Piekuur",
+      "peakDay": "Piekdag"
+    },
+    "export": {
+      "title": "Gegevens Exporteren",
+      "button": "CSV Exporteren"
+    },
+    "weeklyRecap": {
+      "title": "Wekelijkse Samenvatting",
+      "generate": "Samenvattingskaart Genereren",
+      "share": "Delen"
+    }
+  },
+  "profile": {
+    "title": "Profiel",
+    "premium": {
+      "status": "Premium Status",
+      "active": "Premium Actief",
+      "inactive": "Gratis Plan",
+      "restore": "Aankopen Herstellen",
+      "restoring": "Herstellen...",
+      "restored": "Aankopen hersteld!",
+      "noRestoreable": "Geen aankopen om te herstellen"
+    },
+    "settings": {
+      "title": "Instellingen",
+      "language": "Taal",
+      "theme": "Thema",
+      "themeLight": "Licht",
+      "themeDark": "Donker",
+      "themeSystem": "Systeem",
+      "notifications": "Meldingen",
+      "notificationsEnabled": "Ingeschakeld",
+      "notificationsDisabled": "Uitgeschakeld",
+      "dailyReminder": "Dagelijkse Herinnering",
+      "reminderTime": "Herinneringstijd"
+    },
+    "account": {
+      "title": "Account",
+      "email": "E-mail",
+      "signOut": "Uitloggen",
+      "signOutConfirm": "Weet je zeker dat je wilt uitloggen?",
+      "deleteAccount": "Account Verwijderen",
+      "deleteConfirm": "Dit zal je account en alle gegevens permanent verwijderen."
+    },
+    "legal": {
+      "title": "Juridisch",
+      "privacy": "Privacybeleid",
+      "terms": "Servicevoorwaarden"
+    },
+    "about": {
+      "title": "Over",
+      "version": "Versie",
+      "rateApp": "App Beoordelen",
+      "feedback": "Feedback Sturen"
+    }
+  },
+  "auth": {
+    "title": "Welkom",
+    "subtitle": "Privé volgen. Plezier hebben.",
+    "email": "E-mail",
+    "emailPlaceholder": "Voer je e-mail in",
+    "sendMagicLink": "Magic Link Sturen",
+    "sending": "Versturen...",
+    "checkEmail": "Controleer Je E-mail",
+    "checkEmailDescription": "We hebben een magic link naar {{email}} gestuurd. Tik op de link om in te loggen.",
+    "resend": "Link Opnieuw Sturen",
+    "changeEmail": "Ander e-mail gebruiken",
+    "error": {
+      "invalidEmail": "Voer een geldig e-mailadres in",
+      "sendFailed": "Magic link kon niet worden verstuurd. Probeer het opnieuw.",
+      "expired": "Link verlopen. Vraag een nieuwe aan."
+    }
+  },
+  "onboarding": {
+    "skip": "Overslaan",
+    "getStarted": "Aan de slag",
+    "screen1": {
+      "title": "Hoe wil je volgen?",
+      "solo": {
+        "title": "Solo Volgen",
+        "description": "Privé volgen, alleen voor jezelf"
+      },
+      "together": {
+        "title": "Samen Volgen",
+        "description": "Maak een groep met vrienden, familie of partner"
+      },
+      "note": "Eén persoon ontgrendelt Premium. Genodigden nemen gratis deel."
+    },
+    "screen2": {
+      "title": "Wat is je doel?",
+      "reduce": {
+        "title": "Verminderen",
+        "description": "Volgen om bewuster te worden en te verminderen"
+      },
+      "tracking": {
+        "title": "Alleen Volgen",
+        "description": "Bijhouden zonder specifiek doel"
+      },
+      "curiosity": {
+        "title": "Pure Nieuwsgierigheid",
+        "description": "Ik wil gewoon de cijfers weten"
+      }
+    },
+    "screen3": {
+      "title": "Dagelijkse Herinnering",
+      "description": "Ontvang een vriendelijke herinnering om je dag te registreren",
+      "enable": "Herinnering Inschakelen",
+      "noThanks": "Nee bedankt"
+    }
+  },
+  "paywall": {
+    "title": "Premium Ontgrendelen",
+    "subtitle": "Maak groepen en volg samen",
+    "lifetime": "Levenslange Toegang",
+    "price": "{{price}}",
+    "oneTimePurchase": "Eenmalige aankoop",
+    "features": {
+      "groups": "Onbeperkt groepen maken",
+      "invites": "Vrienden uitnodigen (nemen gratis deel)",
+      "analytics": "Geavanceerde analyses & heatmaps",
+      "export": "Je gegevens exporteren",
+      "recap": "Wekelijkse samenvattingskaarten"
+    },
+    "unlock": "Premium Ontgrendelen",
+    "maybeLater": "Misschien Later",
+    "restore": "Aankopen Herstellen",
+    "terms": "Servicevoorwaarden",
+    "privacy": "Privacybeleid"
+  },
+  "log": {
+    "pending": "In afwachting",
+    "confirmed": "Bevestigd",
+    "contested": "Betwist",
+    "deny": "Ontkennen",
+    "denyConfirm": "Deze registratie ontkennen?",
+    "denied": "Registratie ontkend",
+    "timeRemaining": "{{minutes}}m over om te ontkennen"
+  },
+  "notifications": {
+    "dailyReminder": {
+      "title": "Dagelijkse Check-in",
+      "body": "Vergeet niet vandaag te registreren!"
+    },
+    "witnessLog": {
+      "title": "Nieuwe Registratie",
+      "body": "{{name}} heeft er een voor jou geregistreerd"
+    },
+    "dispute": {
+      "title": "Registratie Betwist",
+      "body": "{{name}} heeft je registratie ontkend"
+    }
+  },
+  "errors": {
+    "network": "Netwerkfout. Controleer je verbinding.",
+    "unknown": "Er ging iets mis. Probeer het opnieuw.",
+    "unauthorized": "Sessie verlopen. Log opnieuw in."
+  },
+  "languages": {
+    "en": "Engels",
+    "es": "Spaans",
+    "de": "Duits",
+    "nl": "Nederlands",
+    "fr": "Frans",
+    "pl": "Pools"
+  },
+  "weekdays": {
+    "short": {
+      "mon": "Ma",
+      "tue": "Di",
+      "wed": "Wo",
+      "thu": "Do",
+      "fri": "Vr",
+      "sat": "Za",
+      "sun": "Zo"
+    },
+    "long": {
+      "mon": "Maandag",
+      "tue": "Dinsdag",
+      "wed": "Woensdag",
+      "thu": "Donderdag",
+      "fri": "Vrijdag",
+      "sat": "Zaterdag",
+      "sun": "Zondag"
+    }
+  }
+}

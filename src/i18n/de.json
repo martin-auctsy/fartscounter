@@ -1,0 +1,317 @@
+{
+  "common": {
+    "loading": "Laden...",
+    "error": "Ein Fehler ist aufgetreten",
+    "retry": "Erneut versuchen",
+    "cancel": "Abbrechen",
+    "save": "Speichern",
+    "delete": "Löschen",
+    "confirm": "Bestätigen",
+    "done": "Fertig",
+    "next": "Weiter",
+    "back": "Zurück",
+    "skip": "Überspringen",
+    "close": "Schließen",
+    "yes": "Ja",
+    "no": "Nein",
+    "ok": "OK"
+  },
+  "tabs": {
+    "home": "Start",
+    "groups": "Gruppen",
+    "stats": "Statistiken",
+    "profile": "Profil"
+  },
+  "home": {
+    "title": "Heute",
+    "logButton": "+1",
+    "undoToast": "Erfasst! Tippen zum Rückgängig machen",
+    "undo": "Rückgängig",
+    "todayCount": "Heute",
+    "streak": "Serie",
+    "activeStreak": "Aktive Serie",
+    "cleanStreak": "Saubere Serie",
+    "days": "Tage",
+    "soloMode": "Solo",
+    "groupMode": "Gruppe",
+    "selectGroup": "Gruppe auswählen",
+    "noLogsToday": "Keine Einträge heute",
+    "confidence": {
+      "low": "Niedrig",
+      "medium": "Mittel",
+      "high": "Hoch"
+    },
+    "selfLog": "Selbst",
+    "witnessLog": "Bezeugt"
+  },
+  "groups": {
+    "title": "Gruppen",
+    "locked": {
+      "title": "Gruppen gesperrt",
+      "description": "Schalte Premium frei, um Gruppen zu erstellen und gemeinsam mit Freunden, Familie oder Partner zu tracken.",
+      "unlockButton": "Premium freischalten"
+    },
+    "createGroup": "Gruppe erstellen",
+    "joinGroup": "Gruppe beitreten",
+    "groupName": "Gruppenname",
+    "groupNamePlaceholder": "Gruppenname eingeben",
+    "members": "Mitglieder",
+    "member": "Mitglied",
+    "recentActivity": "Letzte Aktivität",
+    "disputes": "Einsprüche",
+    "noDisputes": "Keine Einsprüche",
+    "invite": {
+      "title": "Mitglieder einladen",
+      "description": "Teile diesen Code mit Freunden, um sie einzuladen",
+      "code": "Einladungscode",
+      "copyCode": "Code kopieren",
+      "codeCopied": "Code kopiert!",
+      "shareLink": "Link teilen",
+      "enterCode": "Einladungscode eingeben",
+      "enterCodePlaceholder": "Code eingeben",
+      "join": "Beitreten",
+      "invalidCode": "Ungültiger Einladungscode"
+    },
+    "settings": {
+      "title": "Gruppeneinstellungen",
+      "resetStats": "Statistiken zurücksetzen",
+      "resetConfirm": "Bist du sicher, dass du alle Gruppenstatistiken zurücksetzen möchtest?",
+      "removeMember": "Mitglied entfernen",
+      "removeConfirm": "Dieses Mitglied aus der Gruppe entfernen?",
+      "transferOwnership": "Eigentum übertragen",
+      "transferConfirm": "Eigentum an dieses Mitglied übertragen?",
+      "leaveGroup": "Gruppe verlassen",
+      "leaveConfirm": "Bist du sicher, dass du diese Gruppe verlassen möchtest?",
+      "deleteGroup": "Gruppe löschen",
+      "deleteConfirm": "Dies wird die Gruppe und alle Daten dauerhaft löschen."
+    },
+    "empty": {
+      "title": "Noch keine Gruppen",
+      "description": "Erstelle eine Gruppe oder tritt einer mit einem Einladungscode bei"
+    },
+    "ownerBadge": "Eigentümer"
+  },
+  "stats": {
+    "title": "Statistiken",
+    "today": "Heute",
+    "thisWeek": "Diese Woche",
+    "thisMonth": "Dieser Monat",
+    "thisYear": "Dieses Jahr",
+    "allTime": "Gesamt",
+    "last7Days": "Letzte 7 Tage",
+    "currentStreak": "Aktuelle Serie",
+    "longestStreak": "Längste Serie",
+    "totalLogs": "Gesamteinträge",
+    "averagePerDay": "Durchschnitt/Tag",
+    "premium": {
+      "title": "Erweiterte Analysen",
+      "description": "Schalte Premium für Heatmaps, Trends und detaillierte Einblicke frei",
+      "unlock": "Premium freischalten"
+    },
+    "heatmap": {
+      "title": "Aktivitäts-Heatmap",
+      "hour": "Stunde",
+      "weekday": "Tag"
+    },
+    "trends": {
+      "title": "Trends",
+      "increasing": "Steigend",
+      "decreasing": "Sinkend",
+      "stable": "Stabil"
+    },
+    "breakdown": {
+      "title": "Aufschlüsselung",
+      "selfVsWitness": "Selbst vs Bezeugt",
+      "self": "Selbst erfasst",
+      "witness": "Bezeugt",
+      "disputeRatio": "Einspruchsrate"
+    },
+    "peakTimes": {
+      "title": "Spitzenzeiten",
+      "peakHour": "Spitzenstunde",
+      "peakDay": "Spitzentag"
+    },
+    "export": {
+      "title": "Daten exportieren",
+      "button": "CSV exportieren"
+    },
+    "weeklyRecap": {
+      "title": "Wochenrückblick",
+      "generate": "Rückblickkarte erstellen",
+      "share": "Teilen"
+    }
+  },
+  "profile": {
+    "title": "Profil",
+    "premium": {
+      "status": "Premium-Status",
+      "active": "Premium aktiv",
+      "inactive": "Kostenloser Plan",
+      "restore": "Käufe wiederherstellen",
+      "restoring": "Wiederherstellen...",
+      "restored": "Käufe wiederhergestellt!",
+      "noRestoreable": "Keine Käufe zum Wiederherstellen"
+    },
+    "settings": {
+      "title": "Einstellungen",
+      "language": "Sprache",
+      "theme": "Design",
+      "themeLight": "Hell",
+      "themeDark": "Dunkel",
+      "themeSystem": "System",
+      "notifications": "Benachrichtigungen",
+      "notificationsEnabled": "Aktiviert",
+      "notificationsDisabled": "Deaktiviert",
+      "dailyReminder": "Tägliche Erinnerung",
+      "reminderTime": "Erinnerungszeit"
+    },
+    "account": {
+      "title": "Konto",
+      "email": "E-Mail",
+      "signOut": "Abmelden",
+      "signOutConfirm": "Bist du sicher, dass du dich abmelden möchtest?",
+      "deleteAccount": "Konto löschen",
+      "deleteConfirm": "Dies wird dein Konto und alle Daten dauerhaft löschen."
+    },
+    "legal": {
+      "title": "Rechtliches",
+      "privacy": "Datenschutzrichtlinie",
+      "terms": "Nutzungsbedingungen"
+    },
+    "about": {
+      "title": "Über",
+      "version": "Version",
+      "rateApp": "App bewerten",
+      "feedback": "Feedback senden"
+    }
+  },
+  "auth": {
+    "title": "Willkommen",
+    "subtitle": "Privat tracken. Spaß haben.",
+    "email": "E-Mail",
+    "emailPlaceholder": "E-Mail eingeben",
+    "sendMagicLink": "Magic Link senden",
+    "sending": "Senden...",
+    "checkEmail": "Prüfe deine E-Mail",
+    "checkEmailDescription": "Wir haben einen Magic Link an {{email}} gesendet. Tippe auf den Link, um dich anzumelden.",
+    "resend": "Link erneut senden",
+    "changeEmail": "Andere E-Mail verwenden",
+    "error": {
+      "invalidEmail": "Bitte gib eine gültige E-Mail ein",
+      "sendFailed": "Magic Link konnte nicht gesendet werden. Bitte versuche es erneut.",
+      "expired": "Link abgelaufen. Bitte fordere einen neuen an."
+    }
+  },
+  "onboarding": {
+    "skip": "Überspringen",
+    "getStarted": "Los geht's",
+    "screen1": {
+      "title": "Wie möchtest du tracken?",
+      "solo": {
+        "title": "Solo-Tracking",
+        "description": "Privat tracken, nur für dich"
+      },
+      "together": {
+        "title": "Gemeinsam tracken",
+        "description": "Erstelle eine Gruppe mit Freunden, Familie oder Partner"
+      },
+      "note": "Eine Person schaltet Premium frei. Eingeladene treten kostenlos bei."
+    },
+    "screen2": {
+      "title": "Was ist dein Ziel?",
+      "reduce": {
+        "title": "Reduzieren",
+        "description": "Tracken, um bewusster zu werden und zu reduzieren"
+      },
+      "tracking": {
+        "title": "Nur Tracken",
+        "description": "Aufzeichnungen führen ohne bestimmtes Ziel"
+      },
+      "curiosity": {
+        "title": "Reine Neugier",
+        "description": "Ich will einfach die Zahlen wissen"
+      }
+    },
+    "screen3": {
+      "title": "Tägliche Erinnerung",
+      "description": "Erhalte eine sanfte Erinnerung, deinen Tag zu erfassen",
+      "enable": "Erinnerung aktivieren",
+      "noThanks": "Nein danke"
+    }
+  },
+  "paywall": {
+    "title": "Premium freischalten",
+    "subtitle": "Erstelle Gruppen und tracke gemeinsam",
+    "lifetime": "Lebenslanger Zugang",
+    "price": "{{price}}",
+    "oneTimePurchase": "Einmaliger Kauf",
+    "features": {
+      "groups": "Unbegrenzte Gruppen erstellen",
+      "invites": "Freunde einladen (treten kostenlos bei)",
+      "analytics": "Erweiterte Analysen & Heatmaps",
+      "export": "Daten exportieren",
+      "recap": "Wöchentliche Rückblickkarten"
+    },
+    "unlock": "Premium freischalten",
+    "maybeLater": "Vielleicht später",
+    "restore": "Käufe wiederherstellen",
+    "terms": "Nutzungsbedingungen",
+    "privacy": "Datenschutzrichtlinie"
+  },
+  "log": {
+    "pending": "Ausstehend",
+    "confirmed": "Bestätigt",
+    "contested": "Angefochten",
+    "deny": "Ablehnen",
+    "denyConfirm": "Diesen Eintrag ablehnen?",
+    "denied": "Eintrag abgelehnt",
+    "timeRemaining": "{{minutes}}m verbleibend zum Ablehnen"
+  },
+  "notifications": {
+    "dailyReminder": {
+      "title": "Täglicher Check-in",
+      "body": "Vergiss nicht, heute zu erfassen!"
+    },
+    "witnessLog": {
+      "title": "Neuer Eintrag",
+      "body": "{{name}} hat einen für dich erfasst"
+    },
+    "dispute": {
+      "title": "Eintrag angefochten",
+      "body": "{{name}} hat deinen Eintrag abgelehnt"
+    }
+  },
+  "errors": {
+    "network": "Netzwerkfehler. Bitte überprüfe deine Verbindung.",
+    "unknown": "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
+    "unauthorized": "Sitzung abgelaufen. Bitte melde dich erneut an."
+  },
+  "languages": {
+    "en": "Englisch",
+    "es": "Spanisch",
+    "de": "Deutsch",
+    "nl": "Niederländisch",
+    "fr": "Französisch",
+    "pl": "Polnisch"
+  },
+  "weekdays": {
+    "short": {
+      "mon": "Mo",
+      "tue": "Di",
+      "wed": "Mi",
+      "thu": "Do",
+      "fri": "Fr",
+      "sat": "Sa",
+      "sun": "So"
+    },
+    "long": {
+      "mon": "Montag",
+      "tue": "Dienstag",
+      "wed": "Mittwoch",
+      "thu": "Donnerstag",
+      "fri": "Freitag",
+      "sat": "Samstag",
+      "sun": "Sonntag"
+    }
+  }
+}
